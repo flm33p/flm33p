@@ -1,57 +1,30 @@
-<h1 align="left">Hey 👋</h1>
+<h1 align="left">Hey 👋 I'm Fran</h1>
 
 ###
 
-<p align="left">My name is Fran and I'm a software engineer, from Spain.</p>
+<p align="left">Software Engineer from Spain 🇪🇸 · Platform Engineering · AI Agents · Blue Team Cybersecurity · Cloud (AWS/GCP)</p>
 
-###
+## About me
 
-<h2 align="left">About me</h2>
+- 🎓 Computer Engineering graduate — focusing on **cloud architecture, cybersecurity and AI in production**
+- ☁️ Building with **AWS & GCP**: microservices, serverless, Terraform, Kubernetes
+- 🛡️ Interested in **defensive security**: Linux hardening, network segmentation, incident analysis
+- 🤖 Exploring **AI agent orchestration** and local LLMs for privacy-first workflows
+- 🔧 Running a **homelab**: self-hosted Gitea, virtualization, networking experiments
+- 📜 Courses & Certs: [Vertex AI Agents with Flutter](https://www.coursera.org/account/accomplishments/verify/X6TMT91J88MC) · [AWS Cloud Technical Essentials](https://www.coursera.org/account/accomplishments/verify/VHSOM8KFHJ86) · [Production ML Systems](https://www.coursera.org/account/accomplishments/verify/ET4A79BW5ZX9) · [Architecting Solutions on AWS](https://www.coursera.org/account/accomplishments/verify/T9P7M3Z283X7)
 
-###
+## How I work
 
-<p align="left">📚 I'm currently doing a Bachelor's Degree in Computer Science<br>🎯Focusing on learning more about cloud architecture, cybersecurity, and AI production.<br>🖥️ I'm planning some projects soon.</p>
+- 🧭 **Plan first, build second** — understand the problem before touching the stack
+- 🔒 **Robust and secure by default**, not as an afterthought
+- ⚙️ **Own your tooling**: control what you use and do it well
+- 🤝 **Pragmatic problem-solving** and clear collaboration
 
-###
-
-<h2 align="left">Some tech I know</h2>
-
-###
+## Find me
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40" alt="googlecloud logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" height="40" alt="ansible logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="40" alt="terraform logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="jupyter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" height="40" alt="raspberrypi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="40" alt="pytorch logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40" alt="tensorflow logo"  />
+  <a href="https://www.linkedin.com/in/flm33p/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:flm33p@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </div>
 
-###
+
